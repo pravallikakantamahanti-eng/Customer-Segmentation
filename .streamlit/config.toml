@@ -1,0 +1,44 @@
+[theme]
+
+base = "light"
+
+primaryColor = "#6D5AE6"
+
+backgroundColor = "#F4F0FF"
+
+secondaryBackgroundColor = "#EEF2FF"
+
+textColor = "#25213B"
+
+borderColor = "#DDD6FE"
+
+dataframeBorderColor = "#DDD6FE"
+
+dataframeHeaderBackgroundColor = "#E8E3FF"
+
+showWidgetBorder = true
+
+baseRadius = "medium"
+
+buttonRadius = "medium"
+
+chartCategoricalColors = [
+    "#6D5AE6",
+    "#5B8DEF",
+    "#E879B9",
+    "#45B8A9",
+    "#F2B84B"
+]
+
+
+[theme.sidebar]
+
+backgroundColor = "#EEF2FF"
+
+secondaryBackgroundColor = "#F4F0FF"
+
+primaryColor = "#6D5AE6"
+
+textColor = "#25213B"
+
+borderColor = "#DDD6FE"
